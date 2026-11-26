@@ -1,0 +1,3 @@
+Coloque aqui os .jar das bibliotecas (veja o README, passo 3):
+  - mongodb-driver-sync, mongodb-driver-core, bson (e bson-record-codec nas versoes 5.x)
+  - driver JDBC do banco de origem, so para a migracao (mysql-connector-j ou ojdbc)
