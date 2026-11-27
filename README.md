@@ -12,7 +12,7 @@ Este projeto é a evolução do trabalho da C2, que usava MySQL: [vtnnnn7/Contro
 
 ## Vídeo de demonstração
 
-[preencher: link do vídeo]
+https://youtube.com/shorts/9LvUOxNHKzc?si=NTEhOM0fqxnuQFLn
 
 ## Funcionalidades
 
